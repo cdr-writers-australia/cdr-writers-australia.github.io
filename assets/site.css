@@ -5,6 +5,7 @@ h1,h2,.brand,.ticket b,summary{font-family:"Iowan Old Style","Palatino Linotype"
 a{color:var(--link)}:focus-visible{outline:3px solid var(--pop);outline-offset:2px}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--card);z-index:9;padding:8px}
 .bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:space-between;padding:calc(8px + env(safe-area-inset-top)) 16px 8px;background:var(--brand);color:#fff}
 .brand{display:flex;gap:8px;align-items:center;color:#fff;text-decoration:none;font-weight:700}.top{display:none}
+.brand img {background: white; border-radius: 17px;}
 button,.btn{font:inherit;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);cursor:pointer}.bar button{background:none;color:#fff;border:0;padding:8px}.js{display:none}.on .tools.js{display:flex}.on .dock .js{display:block}
 .hero{background:var(--brand);color:#fff;padding:32px 20px 48px;display:grid;gap:28px}.hero a:not(.btn){color:#ffd57a}.lead{font-size:1.15rem;max-width:36em}
 .actions{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;flex:1 1 140px}.btn.main{background:var(--pop);border-color:var(--pop);color:#14201c;flex-basis:100%}
